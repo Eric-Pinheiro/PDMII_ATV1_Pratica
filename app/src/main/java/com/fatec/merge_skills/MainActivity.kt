@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.ui.Modifier
 import com.fatec.merge_skills.ui.screens.aula02.Aula02Screen
+import com.fatec.merge_skills.ui.screens.calculadora.CalculadoraScreen
 import com.fatec.merge_skills.ui.theme.MergeskillskotlinTheme
 
 class MainActivity : ComponentActivity() {
@@ -18,7 +19,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             MergeskillskotlinTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Aula02Screen(modifier = Modifier.padding(innerPadding))
+                    CalculadoraScreen(modifier = Modifier.padding(innerPadding))
                 }
             }
         }

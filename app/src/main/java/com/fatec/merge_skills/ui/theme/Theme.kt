@@ -13,11 +13,11 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 
 private val MergeSkillsColorScheme = darkColorScheme(
-    primary = StitchGreen,
+    primary = StitchBlue,
     onPrimary = Color.Black,
-    primaryContainer = StitchGreenContainer,
+    primaryContainer = StitchBlueContainer,
     onPrimaryContainer = Color.White,
-    secondary = StitchGreenDark,
+    secondary = StitchBlueDark,
     onSecondary = Color.White,
     background = Background,
     onBackground = OnSurface,
